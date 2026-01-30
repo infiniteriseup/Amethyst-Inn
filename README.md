@@ -41,14 +41,14 @@ Amethyst Inn is a feature-rich system for client/guest appointment booking, staf
 
 ## 🛠️ Tech Stack
 
-### Frontend (`bry-ly/Amethyst-Inn`)
+### Frontend (`infiniteriseup/Amethyst-Inn`)
 - **[Next.js](https://nextjs.org/):** Modern React framework, App Router
 - **TypeScript:** Type safety throughout
 - **Tailwind CSS, Radix UI, Shadcn/ui:** Fast, accessible, beautiful UI
 - **React Hook Form, Zod:** Form state and validation
 - **Motion, Recharts, Lucide:** Animation, charts, icons
 
-### Backend (`bry-ly/amethyst-inn-server`)
+### Backend (`infiniteriseup/amethyst-inn-server`)
 - **Node.js + Express.js:** Robust API server
 - **MongoDB + Mongoose:** Data persistence for medical/guest data
 - **Prisma (if used for some domain models)**
@@ -71,8 +71,8 @@ Amethyst Inn is a feature-rich system for client/guest appointment booking, staf
 ### 1. Clone Both Repositories
 
 ```bash
-git clone https://github.com/bry-ly/Amethyst-Inn.git
-git clone https://github.com/bry-ly/amethyst-inn-server.git
+git clone https://github.com/infiniteriseup/Amethyst-Inn.git
+git clone https://github.com/infiniteriseup/amethyst-inn-server.git
 ```
 ### 2. Install Dependencies
 
